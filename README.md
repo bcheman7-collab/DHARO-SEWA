@@ -1,2 +1,2 @@
 # DHARO-SEWA
-Public servi
+Public service
